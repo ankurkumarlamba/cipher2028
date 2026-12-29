@@ -1105,25 +1105,12 @@ tbody tr:nth-child(even) {
   gap: 0.25rem;
 }
 
-.footer-copyright,
-.footer-cmt-note {
-  margin: 0;
-  text-align: center;
-}
-
 .footer-copyright {
-  padding: 1.5rem 24px 0.8rem;
+  margin: 0;
+  padding: 1.5rem 24px;
   border-top: 1px solid rgb(255 255 255 / 8%);
   font-size: 0.95rem;
-}
-
-.footer-cmt-note {
-  max-width: 1100px;
-  margin-inline: auto;
-  padding: 1.2rem 24px 2.5rem;
-  color: #dfe7f7;
-  font-size: 1.05rem;
-  line-height: 1.65;
+  text-align: center;
 }
 
 .footer-brand,
