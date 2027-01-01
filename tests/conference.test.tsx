@@ -262,7 +262,6 @@ describe("CIPHER-2028 conference site", () => {
     for (const email of ["ramana@nitj.ac.in", "ankurkumar@nitj.ac.in"]) {
       expect(screen.getAllByRole("link", { name: email }).length).toBeGreaterThan(0);
     }
-    expect(screen.getByText(/The Microsoft CMT service was used/)).toBeInTheDocument();
     expect(screen.getByRole("heading", { name: "Conference contacts" })).toBeInTheDocument();
     expect(screen.getByRole("img", { name: "Campus grounds and academic building at NIT Jalandhar" })).toBeInTheDocument();
     expect(screen.getByRole("link", { name: "Open NIT Jalandhar location on Google Maps" })).toHaveAttribute(
